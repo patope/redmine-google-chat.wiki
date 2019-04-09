@@ -90,9 +90,9 @@ Utilisateur [22 h 10] a ajouté une intégration à cette chaîne : message-en-p
 With this configuration, notification to slack don't work.
 I don't have message post to my channel.
 
-I use Redmine 4.0.2 with Mint Tara and RVM.
+Issue is open : https://github.com/patope/redmine-hangouts-chat/issues/4
 
-( Issue is open : https://github.com/patope/redmine-hangouts-chat/issues/4 )
+I use Redmine 4.0.2 with Debian Stretch and RVM.
 
 **Le tutoriel Installer Redmine sur Debian avec RVM : **
 **https://wiki.visionduweb.fr/index.php?title=Installer_Redmine_sur_Debian_avec_RVM**
